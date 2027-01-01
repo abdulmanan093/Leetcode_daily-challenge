@@ -181,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/abdulmanan093/Leetcode_daily-challenge/tree/master/0278-first-bad-version) |
 | [1201-ugly-number-iii](https://github.com/abdulmanan093/Leetcode_daily-challenge/tree/master/1201-ugly-number-iii) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/abdulmanan093/Leetcode_daily-challenge/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1569-number-of-ways-to-reorder-array-to-get-same-bst](https://github.com/abdulmanan093/Leetcode_daily-challenge/tree/master/1569-number-of-ways-to-reorder-array-to-get-same-bst) |
@@ -437,4 +438,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/abdulmanan093/Leetcode_daily-challenge/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/abdulmanan093/Leetcode_daily-challenge/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
